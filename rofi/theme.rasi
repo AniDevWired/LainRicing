@@ -1,0 +1,65 @@
+configuration {
+    font: "JetBrainsMono Nerd Font Propo 12";
+}
+
+* {
+    /* Theme Color Variables */
+    bg-opaque:  #030B15;
+    surface1:   #1B73B5;
+    crust:      #0A335B;
+    lavender:   #4f95eb;
+    text:       #8bbfff;
+    subtext0:   #8bbfff;
+    red:        #144385;
+    
+    background-color: transparent;
+    text-color:       @text;
+}
+
+window {
+    background-color: transparent;
+    border:           0px;
+    border-color:     @crust;
+    width:            100%;    
+    padding:          800px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @crust;
+    text-color:       @text;
+    children:         [ prompt, entry ];
+    padding:          8px;
+}
+
+prompt {
+    text-color: @lavender;
+}
+
+entry {
+    text-color: @text;
+}
+
+listview {
+    lines:        10;
+    fixed-height: true;
+    scrollbar:    false;
+    spacing:      4px;
+}
+
+element {
+    padding:      8px;
+}
+
+element normal normal, element alternate normal {
+    background-color: transparent;
+    text-color:       @text;
+}
+
+element selected normal {
+    background-color: @surface1;
+    text-color:       @lavender;
+}
